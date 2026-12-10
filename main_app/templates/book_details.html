@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+    <h1>book</h1>
+
+   
+    <p>{{book.book_name}}</p>    
+
+    {% if book.is_best_seler %}
+    <p>book is best seller</p>
+    {% else %}
+    <p>not best seller yet</p>
+    {% endif %}
+
+{% endblock content %}

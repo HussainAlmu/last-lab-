@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+    <h1>{{ form.instance.pk|yesno:"Update,Create" }} character</h1>    <form method="post">
+        {% csrf_token %}
+        {{form}}
+        <button>{{ form.instance.pk|yesno:"Update,Create" }} character</button>    </form>
+{% endblock content %}
+

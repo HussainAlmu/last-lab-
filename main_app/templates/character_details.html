@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+
+{% block content %}
+    <h1>character Details</h1>
+
+    <p>character: {{character.name}}</p>
+        <a href="/character/{{character.id}}/edit">Edit Book</a>
+
+    <form action="/character/{{character.id}}/delete/" method='post'>
+        {% csrf_token %}
+        <button>Delete Book</button>
+    </form>
+{% endblock content %}

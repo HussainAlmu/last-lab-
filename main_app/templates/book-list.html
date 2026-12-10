@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+    <h1>Author List</h1>
+    {% for oneBook in books %}
+    <p>{{oneBook.book_name}}</p>
+    <a href=books/{{oneBook.id}}>link</a>
+    <a href=/books/{{oneBook.id}}/delete>delete</a>
+    <a href=/books/{{oneBook.id}}/edit>edit</a>
+    
+    {% endfor %}
+{% endblock content %}

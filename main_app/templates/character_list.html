@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+
+{% block content %}
+    <h1>All character</h1>
+    {% for one_character in character %}
+        <p>name: {{one_character.name}}</p>
+        <p>book: {{one_character.book.book_name}}</p>
+    {% endfor %}
+{% endblock content %}
